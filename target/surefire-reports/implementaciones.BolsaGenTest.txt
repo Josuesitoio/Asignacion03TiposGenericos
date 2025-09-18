@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: implementaciones.BolsaGenTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0 s <<< FAILURE! - in implementaciones.BolsaGenTest
+testAgregarYObtener  Time elapsed: 0 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <Holin> but was: <Hello>
+	at implementaciones.BolsaGenTest.testAgregarYObtener(BolsaGenTest.java:21)
+
